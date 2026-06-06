@@ -24,6 +24,4 @@ Clinical Endpoint · Clinical Endpoint A text-based adventure game set in the bi
 
 1. 环境要求：**.NET 6 / 8 SDK** 或更高版本
 2. 克隆或下载本仓库
-3. 在项目根目录打开终端，执行：
-   ```bash
-   dotnet run
+3.找到exe可运行程序双击
